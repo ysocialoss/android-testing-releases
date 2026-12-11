@@ -1,0 +1,50 @@
+{
+  "unreleased": [
+    {
+      "category": "new",
+      "title": "A full post composer",
+      "body": "Attach up to four images, a GIF, a song, an audio file or a voice message to your posts and replies.\nAdd polls, with anonymous voting if you like.\nSave posts as drafts and pick them up later. Drafts are searchable and show when they expire.\n#topics and @mentions are suggested while you type."
+    },
+    {
+      "category": "new",
+      "title": "Quote posts",
+      "body": "The repost menu now has Quote, so you can repost with your own comment."
+    },
+    {
+      "category": "new",
+      "title": "Replies with everything a post has",
+      "body": "Replies now open the full composer, so they can carry images, GIFs, songs, voice messages and polls too.\nThe post you're answering shows above your reply.\nA reply you started stays until you send it or leave the post."
+    },
+    {
+      "category": "new",
+      "title": "Share posts and profiles",
+      "body": "The new Share button on posts and profiles copies the link or sends it to people in Messages."
+    },
+    {
+      "category": "new",
+      "title": "Link cards in Messages",
+      "body": "Links to posts, profiles, YouTube videos, images and websites now show a card under the message.\nYouTube videos and outside images only load when you tap them."
+    },
+    {
+      "category": "new",
+      "title": "What's new after every update",
+      "body": "After an update, this overview shows what changed since your last build.\nThe full changelog is behind the megaphone on your profile."
+    },
+    {
+      "category": "improved",
+      "title": "Profiles load more as you scroll",
+      "body": "The Posts, Replies and Reposts tabs keep loading older posts as you reach the end."
+    },
+    {
+      "category": "improved",
+      "title": "Faster chats",
+      "body": "Opening a chat no longer decrypts every key again, so it opens quicker."
+    },
+    {
+      "category": "fixed",
+      "title": "Messages",
+      "body": "Posts and profiles opened from a chat now open on top of it instead of underneath.\nA failed download in a chat could freeze the app. It doesn't anymore.\nFixed an encryption error when many messages were handled at once."
+    }
+  ],
+  "releases": []
+}
