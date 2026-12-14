@@ -2,6 +2,18 @@
   "unreleased": [],
   "releases": [
     {
+      "versionCode": 41,
+      "versionName": "0.1.41",
+      "entries": [
+        {
+          "category": "fixed",
+          "title": "Sharing quotes as an image",
+          "body": "The person you quoted now shows with their profile picture instead of just the first letter of their name."
+        }
+      ],
+      "date": "2026-12-14T12:16:41Z"
+    },
+    {
       "versionCode": 40,
       "versionName": "0.1.40",
       "entries": [
