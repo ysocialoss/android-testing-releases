@@ -2,6 +2,68 @@
   "unreleased": [],
   "releases": [
     {
+      "versionCode": 62,
+      "versionName": "0.1.62",
+      "entries": [
+        {
+          "category": "new",
+          "title": "Calls in chats",
+          "body": "Start and join voice calls in your chats, with a full screen for incoming ones.\nWatch screens in voice chats and share your own.\nChoose your microphone and speaker."
+        },
+        {
+          "category": "new",
+          "title": "Advent calendar",
+          "body": "Open a door every day until Christmas Eve, from the gift in the feed or the menu.\nThe big doors hold badges and effects for your profile."
+        },
+        {
+          "category": "new",
+          "title": "Better chats",
+          "body": "React with any emoji, search your chats, and see who read a message.\nFilter and mute chats, mark them all as read, and hold a chat for more.\nMention people, format your messages and keep unsent drafts.\nReport messages to the moderators."
+        },
+        {
+          "category": "new",
+          "title": "Home",
+          "body": "A Following feed, trending topics and a button for new posts.\nPosts by the same person show as threads."
+        },
+        {
+          "category": "new",
+          "title": "Profiles",
+          "body": "Badges, links, Twitch and name paints show on profiles.\nSet a status, and message or report people from their profile.\nChristmas hats, snow and other decorations for the season."
+        },
+        {
+          "category": "new",
+          "title": "Make it yours",
+          "body": "Choose which shortcuts are in the navigation and in what order.\nPick a logo; the app icon follows it."
+        },
+        {
+          "category": "new",
+          "title": "Moderation notices",
+          "body": "See decisions about your posts and account, and appeal them."
+        },
+        {
+          "category": "improved",
+          "title": "Signing up",
+          "body": "Get started in three steps, and open invite links in the app."
+        },
+        {
+          "category": "improved",
+          "title": "Notifications",
+          "body": "They show what a message says and who's calling."
+        },
+        {
+          "category": "improved",
+          "title": "Links and connection",
+          "body": "Links to ysocial can open in the app.\nThe app tells you when there's no connection."
+        },
+        {
+          "category": "fixed",
+          "title": "Deleted posts",
+          "body": "Posts that get deleted now disappear right away."
+        }
+      ],
+      "date": "2026-12-14T21:25:51Z"
+    },
+    {
       "versionCode": 43,
       "versionName": "0.1.43",
       "entries": [
