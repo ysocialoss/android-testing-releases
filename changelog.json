@@ -2,6 +2,43 @@
   "unreleased": [],
   "releases": [
     {
+      "versionCode": 43,
+      "versionName": "0.1.43",
+      "entries": [
+        {
+          "category": "new",
+          "title": "Activity",
+          "body": "The Activity tab shows likes, replies, reposts, mentions and new followers.\nActivity and Messages show how many unread ones you have."
+        },
+        {
+          "category": "new",
+          "title": "Search",
+          "body": "Tap the search icon on Home to find people, posts and #topics.\nFilter posts by date or user, and pick up recent searches again."
+        },
+        {
+          "category": "new",
+          "title": "Menu",
+          "body": "The menu on Home opens from the side, with What's new, events, reporting, bugs and the legal pages."
+        },
+        {
+          "category": "new",
+          "title": "Edit your profile",
+          "body": "Change your name, username, bio and pronouns.\nPick and crop a new picture and banner.\nChoose a paint for your name."
+        },
+        {
+          "category": "new",
+          "title": "Voice chats in the app",
+          "body": "Join a voice chat right from its post, and keep browsing while you talk.\nMute yourself, deafen, see who's there, or vote to remove someone.\nHosts can mute and remove people, or end the chat for everyone."
+        },
+        {
+          "category": "new",
+          "title": "More settings",
+          "body": "Account: invites, your data and deleting your account.\nConnections: link other accounts and your own domain to your profile.\nNotifications: choose what you hear about, and turn on push notifications for this device.\nPrivacy and safety: feed personalisation, blocked accounts and more."
+        }
+      ],
+      "date": "2026-12-14T14:55:55Z"
+    },
+    {
       "versionCode": 41,
       "versionName": "0.1.41",
       "entries": [
