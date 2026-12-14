@@ -2,6 +2,68 @@
   "unreleased": [],
   "releases": [
     {
+      "versionCode": 40,
+      "versionName": "0.1.40",
+      "entries": [
+        {
+          "category": "new",
+          "title": "A menu on every post",
+          "body": "The … button lets you edit, delete or pin your own posts. Editing works for 15 minutes after posting.\nSave any post, and find it again behind the bookmark on your profile.\nReport posts, replies and quotes to the moderators.\n\"Why am I seeing this?\" explains how a post got into your feed."
+        },
+        {
+          "category": "new",
+          "title": "Follow and block from posts",
+          "body": "Tap the author of a post to follow them or open their profile.\nYou can follow and block from the post menu too.\nYour blocked accounts are listed in Settings, under Privacy and safety."
+        },
+        {
+          "category": "new",
+          "title": "Vote in polls and open #topics",
+          "body": "Polls in posts can now be voted in.\nTap a #topic to see the posts that use it."
+        },
+        {
+          "category": "new",
+          "title": "Post activity",
+          "body": "See who liked, reposted and quoted a post, and who voted for what in public polls."
+        },
+        {
+          "category": "new",
+          "title": "Translate posts",
+          "body": "Choose Translate in a post's menu to read it in your phone's language. Show original brings the original text back."
+        },
+        {
+          "category": "new",
+          "title": "Share a post as an image",
+          "body": "Pick from eight styles with different colours, in story, portrait or square format.\nDownload the image, copy it or share it to another app."
+        },
+        {
+          "category": "new",
+          "title": "Crop images before posting",
+          "body": "Crop, zoom, rotate and flip the images you attach."
+        },
+        {
+          "category": "new",
+          "title": "Start a voice chat",
+          "body": "Give it a title and choose who can join: people you invite, friends or everyone.\nTalking isn't in the app yet, so your voice chat opens in the browser."
+        },
+        {
+          "category": "improved",
+          "title": "Sending posts and profiles",
+          "body": "Send them to group chats, find people by name and add a message."
+        },
+        {
+          "category": "improved",
+          "title": "Reply threads and reposting",
+          "body": "Collapse and expand reply threads.\nLong press the repost button to repost right away."
+        },
+        {
+          "category": "fixed",
+          "title": "Times and photos",
+          "body": "Times like \"5 minutes ago\" now stay up to date while a screen is open.\nFixed a crash when sending photos in Messages on Android 9 to 11."
+        }
+      ],
+      "date": "2026-12-14T12:05:18Z"
+    },
+    {
       "versionCode": 34,
       "versionName": "0.1.34",
       "entries": [
